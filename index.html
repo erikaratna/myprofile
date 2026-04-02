@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Profil Saya</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff9ecf, #ff4da6);
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: rgba(0,0,0,0.3);
+}
+
+/* HOME */
+.home {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 2s ease;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.2);
+    padding: 20px;
+    border-radius: 20px;
+    margin: 20px;
+    width: 300px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    animation: fadeIn 1.5s ease;
+}
+
+/* HOVER */
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* ANIMASI */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Profile Saya</h2>
+</nav>
+
+<section class="home">
+    <h1>Erika Ratna</h1>
+    <p>Siswa</p>
+</section>
+
+<div class="card">
+    <h2>Tentang Saya</h2>
+    <p>Halo, saya Erika. Saya percaya bahwa hidup adalah tentang menikmati setiap proses. Saya mencoba untuk tetap menjadi diri sendiri dan menemukan kebahagiaan dari hal-hal kecil di sekitar saya.</p>
+</div>
+
+<div class="card">
+    <h2>Biodata</h2>
+    <p>Nama: Ni Kadek Erika Ratna Lestari</p>
+    <p>Kelas: XI B1</p>
+    <p>Umur: 17</p>
+    <p>Sekolah: SMAN 2 Mengwi</p>
+</div>
+
+<div class="card">
+    <h2>Hobi</h2>
+    <p>Saya suka menghabiskan waktu dengan hal-hal yang saya sukai, seperti mendengarkan musik dan menikmati momen santai di waktu luang.</p>
+</div>
+
+<div class="card">
+    <h2>Kontak</h2>
+    
+    <p>Instagram: 
+        <a href="https://instagram.com/erikaratnaaa" target="_blank">
+            @erikaratnaaa
+        </a>
+    </p>
+
+</body>
+</html>
